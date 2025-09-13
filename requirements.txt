@@ -1,0 +1,54 @@
+opencv-python
+streamlit
+numpy
+pillow
+twilio
+flask 
+flask-socketio 
+opencv-contrib-python
+# # Core computer vision and image processing
+# opencv-python==4.8.1.78
+# opencv-contrib-python==4.8.1.78
+# numpy==1.24.3
+
+# # Web-based GUI framework
+# streamlit==1.28.1
+
+# # Image processing and utilities
+# Pillow==10.0.1
+# scipy==1.11.3
+
+# # Additional utilities for the advanced features
+# python-dateutil==2.8.2
+# pytz==2023.3
+# twilio
+
+# # Optional: Enhanced face recognition (uncomment for better accuracy)
+# # dlib==19.24.2
+# # face-recognition==1.3.0
+# # cmake==3.27.6
+
+# # Optional: Advanced object detection with YOLO (uncomment for better object detection)
+# # ultralytics==8.0.186
+# # torch==2.0.1
+# # torchvision==0.15.2
+
+# # Development and debugging (optional)
+# # matplotlib==3.7.2
+# # plotly==5.17.0
+
+# # Optional: For better face recognition (recommended upgrade)
+# # Uncomment the lines below for enhanced face recognition capabilities
+# # dlib==19.24.2
+# # face-recognition==1.3.0
+# # cmake==3.27.6
+
+# # Optional: For YOLO object detection (if you want to use pre-trained YOLO models)
+# # Uncomment the lines below for advanced object detection
+# # torch==2.0.1
+# # torchvision==0.15.2
+# # ultralytics==8.0.186
+
+# # Development and debugging tools (optional)
+# # matplotlib==3.7.2
+# # seaborn==0.12.2
